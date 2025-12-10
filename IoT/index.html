@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - IoT Website</title>
+    <link rel="stylesheet" href="styles-login.css">
+</head>
+<body class="login-body fade-in">
+
+    <div class="login-container">
+        <h1>Bem-vindo à Plataforma IoT</h1>
+        <p>Acesse ou cadastre-se para continuar</p>
+
+        <!-- LOGIN -->
+        <div id="loginBox" class="login-box slide-up">
+            <input type="text" id="loginUser" placeholder="Usuário">
+            <input type="password" id="loginPass" placeholder="Senha">
+            <button onclick="login()">Entrar</button>
+            <p class="swap-link" onclick="showRegister()">Não possui conta? Cadastre-se</p>
+
+            <p id="errorMsgLogin" class="login-error"></p>
+        </div>
+
+        <!-- REGISTRO -->
+        <div id="registerBox" class="login-box slide-up is-hidden">
+            <input type="text" id="regUser" placeholder="Novo Usuário">
+            <input type="password" id="regPass" placeholder="Nova Senha">
+            <button onclick="registerUser()">Cadastrar</button>
+            <p class="swap-link" onclick="showLogin()">Já possui conta? Entrar</p>
+
+            <p id="errorMsgRegister" class="login-error"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
